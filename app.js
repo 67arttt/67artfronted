@@ -5,7 +5,7 @@
 
 "use strict";
 
-const API_URL = "https://sole-backend.onrender.com/";
+const API_URL = "https://six7artbackend.onrender.com";
 
 function api(path) {
     return API_URL.replace(/\/+$/, "") + path;
